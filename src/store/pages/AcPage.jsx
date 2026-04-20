@@ -4,7 +4,7 @@ import Navbar from '../components/Navbar'
 import Footer from '../components/footer'
 import { Link } from 'react-router-dom'
 
-function AcPage() {
+function  AcPage() {
    const [selectedProduct,setSelectedProduct]=useState([]);
 
    function companyHandler(comp){
